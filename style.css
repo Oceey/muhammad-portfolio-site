@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    padding:0;
+    color:#333;
+}
+
+h1{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+img{
+    display:block;
+    margin:20px auto;
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+h2{
+    color:#0d6efd;
+    margin-left:20px;
+}
+
+p, ul{
+    margin:20px;
+    line-height:1.6;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
